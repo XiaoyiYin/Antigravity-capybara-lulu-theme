@@ -1,0 +1,50 @@
+{
+  "id": "02-lulu-sunny",
+  "label": "水豚噜噜 · 橘子晴天",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFF8E6",
+    "foreground": "#38210C",
+    "primary": "#C64D06",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#B34406",
+    "sidebar": "#FCE1BC",
+    "card": "#FFFDF4",
+    "homeGlow": "#FFA93866",
+    "border": "#DE86265C",
+    "cardBorder": "#E3811C75",
+    "sidebarStrong": "#F8D09E",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#BF66108C",
+    "cardBorderStrong": "#BF6610A6",
+    "link": "#BA5206",
+    "success": "#3B7A34",
+    "warning": "#A16105",
+    "error": "#C23822"
+  },
+  "syntax": {
+    "comment": "#917250",
+    "punctuation": "#7A5636",
+    "property": "#99580A",
+    "deleted": "#C23822",
+    "inserted": "#3B7A34",
+    "tag": "#B04016",
+    "constant": "#BC5008",
+    "number": "#BC5008",
+    "string": "#3B7A34",
+    "attrName": "#99580A",
+    "builtin": "#4C7529",
+    "operator": "#B54A0E",
+    "variable": "#38210C",
+    "attrValue": "#3B7A34",
+    "keyword": "#C64D06",
+    "function": "#A85B05",
+    "className": "#B04016",
+    "regex": "#C23822"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/home-sunny.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/chat-sunny.webp", "rendering": "auto", "opacity": 0.85 },
+    "chatColumn": { "src": "assets/chat-column-lulu.svg", "rendering": "auto", "opacity": 0.95 }
+  }
+}

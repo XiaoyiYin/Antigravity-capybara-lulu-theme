@@ -1,0 +1,50 @@
+{
+  "id": "04-lulu-nightwork",
+  "label": "水豚噜噜 · 橘灯加班夜",
+  "mode": "dark",
+  "seeds": {
+    "background": "#21160E",
+    "foreground": "#FFF3DE",
+    "primary": "#FA8A24",
+    "primaryForeground": "#1F1003",
+    "codeForeground": "#FFD054",
+    "sidebar": "#2E1F13",
+    "card": "#332316",
+    "homeGlow": "#FA8A2448",
+    "border": "#E6963B3D",
+    "cardBorder": "#F59E3654",
+    "sidebarStrong": "#1A110A",
+    "cardStrong": "#402C1C",
+    "borderStrong": "#F7AA4A6E",
+    "cardBorderStrong": "#FABA5C85",
+    "link": "#FFC44D",
+    "success": "#8FD16A",
+    "warning": "#FFD45E",
+    "error": "#F5785B"
+  },
+  "syntax": {
+    "comment": "#BA9B79",
+    "punctuation": "#DBBFA0",
+    "property": "#FFD26B",
+    "deleted": "#F5785B",
+    "inserted": "#8FD16A",
+    "tag": "#FF8547",
+    "constant": "#FFAD42",
+    "number": "#FFAD42",
+    "string": "#94D46E",
+    "attrName": "#FFD26B",
+    "builtin": "#C9D96C",
+    "operator": "#FFA03D",
+    "variable": "#FFF3DE",
+    "attrValue": "#94D46E",
+    "keyword": "#FF9429",
+    "function": "#FFD666",
+    "className": "#FFB84D",
+    "regex": "#F5785B"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/home-nightwork.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/chat-nightwork.webp", "rendering": "auto", "opacity": 0.88 },
+    "chatColumn": { "src": "assets/chat-column-lulu-dark.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "01-lulu-work",
+  "label": "水豚噜噜 · 芒果上班计",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFF9E8",
+    "foreground": "#3A240E",
+    "primary": "#C24C06",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#AE4505",
+    "sidebar": "#FDEAB8",
+    "card": "#FFFDF5",
+    "homeGlow": "#FFBA3866",
+    "border": "#D98A2B5C",
+    "cardBorder": "#DF852073",
+    "sidebarStrong": "#F9DD94",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#BA69128C",
+    "cardBorderStrong": "#BA6912A6",
+    "link": "#B85806",
+    "success": "#3D7A32",
+    "warning": "#9E6204",
+    "error": "#BF3A24"
+  },
+  "syntax": {
+    "comment": "#8F7352",
+    "punctuation": "#785838",
+    "property": "#965B0B",
+    "deleted": "#BF3A24",
+    "inserted": "#3D7A32",
+    "tag": "#A84418",
+    "constant": "#B8520A",
+    "number": "#B8520A",
+    "string": "#3D7A32",
+    "attrName": "#965B0B",
+    "builtin": "#4E752A",
+    "operator": "#B04E10",
+    "variable": "#3A240E",
+    "attrValue": "#3D7A32",
+    "keyword": "#C24C06",
+    "function": "#A65F06",
+    "className": "#A84418",
+    "regex": "#BF3A24"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/home-work.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/chat-work.webp", "rendering": "auto", "opacity": 0.85 },
+    "chatColumn": { "src": "assets/chat-column-lulu.svg", "rendering": "auto", "opacity": 0.95 }
+  }
+}

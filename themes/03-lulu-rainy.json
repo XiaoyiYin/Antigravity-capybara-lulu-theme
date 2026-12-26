@@ -1,0 +1,50 @@
+{
+  "id": "03-lulu-rainy",
+  "label": "水豚噜噜 · 暖灯听雨",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1E1710",
+    "foreground": "#FDF2DC",
+    "primary": "#F5A623",
+    "primaryForeground": "#211304",
+    "codeForeground": "#FFBE55",
+    "sidebar": "#2A2015",
+    "card": "#2F2418",
+    "homeGlow": "#F5A62348",
+    "border": "#E09D453B",
+    "cardBorder": "#F2A74252",
+    "sidebarStrong": "#18120B",
+    "cardStrong": "#3B2D1E",
+    "borderStrong": "#F5B2546B",
+    "cardBorderStrong": "#F7BE6882",
+    "link": "#FFA43B",
+    "success": "#8FD16A",
+    "warning": "#FFD257",
+    "error": "#F57B5E"
+  },
+  "syntax": {
+    "comment": "#B59C7A",
+    "punctuation": "#D6C0A0",
+    "property": "#FFCA66",
+    "deleted": "#F57B5E",
+    "inserted": "#8FD16A",
+    "tag": "#FA8B55",
+    "constant": "#FFA83E",
+    "number": "#FFA83E",
+    "string": "#96D672",
+    "attrName": "#FFCA66",
+    "builtin": "#C9D96C",
+    "operator": "#FF9F40",
+    "variable": "#FDF2DC",
+    "attrValue": "#96D672",
+    "keyword": "#FF9933",
+    "function": "#FFD15C",
+    "className": "#FFB547",
+    "regex": "#F57B5E"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/home-rainy.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/chat-rainy.webp", "rendering": "auto", "opacity": 0.88 },
+    "chatColumn": { "src": "assets/chat-column-lulu-dark.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}
