@@ -5,10 +5,10 @@
 **纯正黄橘噜噜色 4 套主题（2 浅 + 2 深，零紫色）**  
 **48 帧动态 Home 壁纸 · 柔和护眼 Chat 伴读背景 · 3D 盲盒级全身 Q 弹对话框桌宠**
 
-[![Version](https://img.shields.io/badge/version-4.2.0-FA8A24?style=flat-square)](./plugin.json)
+[![Version](https://img.shields.io/badge/version-4.3.0-FA8A24?style=flat-square)](./plugin.json)
 [![Themes](https://img.shields.io/badge/themes-2%20Light%20%2B%202%20Dark-FFB627?style=flat-square)](#-4-套纯正黄橘主题一览)
 [![Zero Purple](https://img.shields.io/badge/palette-Zero%20Purple-C24C06?style=flat-square)](#-亮点特色)
-[![Size](https://img.shields.io/badge/bundle-~1.73%20MiB-55943C?style=flat-square)](#-仓库结构)
+[![Size](https://img.shields.io/badge/bundle-~1.76%20MiB-55943C?style=flat-square)](#-仓库结构)
 
 ![水豚噜噜主题预览](./docs/preview.png)
 
@@ -21,8 +21,8 @@
 - **纯正黄橘噜噜色（零紫色）**：以奶油黄、芒果黄、橘子橘、焦糖棕为主调，搭配少量橘叶绿与柿子红作为成功/报错语义色，界面与代码语法高亮均通过 WCAG AA 护眼高对比度校核。
 - **48 帧循环动态 Home 壁纸**：每套主题配备独立 WebP 动画（眨眼、咖啡热气、阳光浮尘、琥珀落雨与暖灯呼吸），底部渐隐无缝衔接主题底色。
 - **柔和护眼 Chat 伴读背景**：对聊天区域做柔光模糊与中心阅读区提纯 veil，长时间看代码与长对话依然清爽清晰。
-- **3D 盲盒级全身对话框桌宠**：自带浅/深双模式 SVG 挂件，锚定在对话框上方右侧边沿；**招手打招呼 / 抱大橘子笑 / 鼓腮叉腰哼** 3 种同模动作每 4 秒 Q 弹轮播，完整双脚、光洁无多余鼻孔、深色底零白边，且支持 `prefers-reduced-motion` 无障碍减动效。
-- **轻量自包含**：核心插件文件仅约 **1.73 MiB**，不含多余原图与外部资源引用。
+- **抖音官方风格 5 动作 3D 盲盒全身对话框桌宠**：自带浅/深双模式 SVG 挂件，锚定在对话框上方右侧边沿；**招手打招呼 / 抱大橘子笑 / 鼓腮叉腰哼 / 瘫坐吃香蕉 / 张嘴露大牙** 5 种同模动作随 **3.5 秒** Q 弹节拍无缝轮播，光洁无鼻孔、双脚完整、深色底零白边，支持 `prefers-reduced-motion` 无障碍减动效。
+- **轻量自包含**：核心插件文件仅约 **1.76 MiB**，不含多余原图与外部资源引用。
 
 ---
 
@@ -109,7 +109,7 @@ Antigravity-capybara-lulu-theme/
 
 ## English Quick Start
 
-A warm, **zero-purple** Capybara Lulu UI theme bundle for Google Antigravity featuring **4 themes (2 Light + 2 Dark)**, **48-frame animated Home wallpapers**, soft **Chat reading backdrops**, and a **3-pose matte 3D clay mascot** (`chatColumn` SVG) bouncing beside the chat column.
+A warm, **zero-purple** Capybara Lulu UI theme bundle for Google Antigravity featuring **4 themes (2 Light + 2 Dark)**, **48-frame animated Home wallpapers**, soft **Chat reading backdrops**, and a **5-pose Douyin-style matte 3D clay mascot** (`chatColumn` SVG: waving, hugging orange, pouting on hips, banana slump, and big-tooth grin) synced to a 3.5s bounce beat beside the chat column.
 
 - **Windows:** `irm https://raw.githubusercontent.com/XiaoyiYin/Antigravity-capybara-lulu-theme/main/install.ps1 | iex`
 - **macOS / Linux:** `curl -fsSL https://raw.githubusercontent.com/XiaoyiYin/Antigravity-capybara-lulu-theme/main/install.sh | bash`
