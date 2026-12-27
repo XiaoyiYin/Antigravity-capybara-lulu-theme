@@ -1,6 +1,6 @@
 {
   "id": "03-lulu-rainy",
-  "label": "水豚噜噜 · 暖灯听雨",
+  "label": "水豚噜噜 · 橘子时光",
   "mode": "dark",
   "seeds": {
     "background": "#1E1710",
@@ -45,6 +45,6 @@
   "wallpapers": {
     "home": { "src": "assets/home-rainy.webp", "rendering": "auto", "opacity": 1 },
     "chat": { "src": "assets/chat-rainy.webp", "rendering": "auto", "opacity": 0.88 },
-    "chatColumn": { "src": "assets/chat-column-lulu-dark.svg", "rendering": "auto", "opacity": 0.92 }
+    "chatColumn": { "src": "assets/chat-column-rainy.svg", "rendering": "auto", "opacity": 0.92 }
   }
 }

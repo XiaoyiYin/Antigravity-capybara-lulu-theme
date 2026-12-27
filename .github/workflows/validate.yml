@@ -1,0 +1,54 @@
+name: Validate Plugin
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate manifest, themes, contrast, zero-purple palette, SVGs and repo hygiene
+        run: python3 scripts/validate_plugin.py --root . --repo-mode
+
+      - name: Check shell scripts syntax and LF line endings
+        run: |
+          bash -n install.sh
+          bash -n uninstall.sh
+          python3 -c '
+          for p in ("install.sh", "uninstall.sh"):
+              raw = open(p, "rb").read()
+              if b"\r\n" in raw:
+                  raise SystemExit(f"CRLF detected in {p}")
+          print("Shell scripts LF check passed.")
+          '
+
+      - name: Validate PowerShell scripts syntax and ASCII cleanliness
+        run: |
+          pwsh -NoProfile -Command '
+            foreach ($file in @("install.ps1", "uninstall.ps1")) {
+              $tokens = $null
+              $errors = $null
+              [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $file).Path, [ref]$tokens, [ref]$errors)
+              if ($errors -and $errors.Count -gt 0) {
+                $errors | ForEach-Object { Write-Error "$file : $_" }
+                exit 1
+              }
+              $bytes = [System.IO.File]::ReadAllBytes((Resolve-Path $file).Path)
+              $nonAscii = $bytes | Where-Object { $_ -gt 127 }
+              if ($nonAscii.Count -gt 0) {
+                Write-Error "$file contains non-ASCII byte(s)."
+                exit 1
+              }
+              Write-Host "PowerShell OK (0 errors, pure ASCII): $file"
+            }
+          '
