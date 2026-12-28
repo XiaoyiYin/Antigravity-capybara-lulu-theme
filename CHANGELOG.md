@@ -2,6 +2,22 @@
 
 All notable changes to **Capybara Lulu Theme (水豚噜噜 · 芒果橘子全家桶)** are documented in this file.
 
+## [5.1.0] - 2026-12-28
+
+### Changed
+- **100% AI-Original 16:9 3D Scene Wallpapers (48-Frame Animated WebP)**:
+  - Replaced all 4 Home wallpapers (`home-work.webp`, `home-sunny.webp`, `home-rainy.webp`, `home-nightwork.webp`) with 100% AI-original Douyin-style matte 3D clay scenes — strictly zero purple, zero cool blue walls/cups/skies, smooth nostril-free snouts, and full feet.
+  - Precisely positioned 48-frame micro-animations per scene: natural blinking, rising warm-white coffee steam, golden sunlight motes, window-glass-masked amber rain streaks (without overlapping Lulu, frames, or plants), and warm desk-lamp breathing.
+- **Refreshed Eye-Care Chat Backdrops & Visual Previews**:
+  - Re-generated all 4 soft blurred Chat reading backdrops (`chat-*.webp`, `1440x810`) matched to each theme's exact background color (`#FAF2DE`, `#FFF9EB`, `#1E1710`, `#140F0A`).
+  - Refreshed `docs/preview.png` and `docs/demo.gif` to showcase the full v5.1.0 all-original visual suite.
+- **Manifest & Documentation**:
+  - Bumped `plugin.json` (repo and local plugin directory) to `5.1.0` with updated description and `suggestedPrompts`.
+  - Updated `README.md` to reflect 100% AI-original visual assets across all wallpapers, mascots, and logo, and removed the completed v5.1 roadmap item.
+
+### Added
+- **Repository `.gitattributes`**: Locked cross-platform line endings (`*.sh`, `*.py`, `*.json`, `*.md`, `*.yml`, `*.yaml`, `*.svg` to `lf`; `*.ps1` to `crlf`) and declared binary handling for `*.png`, `*.webp`, `*.gif`, and `*.jpg`.
+
 ## [5.0.0] - 2026-12-27
 
 ### Added

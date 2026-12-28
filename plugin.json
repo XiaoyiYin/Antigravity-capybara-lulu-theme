@@ -1,8 +1,8 @@
 {
   "name": "capybara-lulu-theme",
   "displayName": "水豚噜噜 · 芒果橘子全家桶",
-  "version": "5.0.0",
-  "description": "2 组原生明暗自动配对（4 套零紫色纯黄橘主题：摸鱼日常 护眼浅/OLED深 + 橘子时光 元气浅/暖灯深）、v5.0 深度程序化暖色/OLED 精修 48 帧动态 Home 壁纸与护眼 Chat 伴读背景、4 套专属 8 动作 100% AI 原创抖音风 3D 盲盒全身桌宠与高清 3D 徽章 Logo。",
+  "version": "5.1.0",
+  "description": "纯正黄橘噜噜色 2 组原生明暗自动配对（4 套主题，零紫色）：摸鱼日常（护眼奶油纸/OLED 焦糖深黑）与橘子时光（清透暖白/烘焙琥珀暖灯夜）。内置 4 套 100% AI 原创抖音同风 3D 场景 48 帧动态壁纸、护眼 Chat 伴读背景、4 套专属 8 动作 3D 盲盒全身桌宠与高清 3D 徽章 Logo。",
   "logo": "assets/logo.png",
   "author": {
     "name": "XiaoyiYin",
@@ -11,8 +11,8 @@
   "homepage": "https://github.com/XiaoyiYin/Antigravity-capybara-lulu-theme",
   "repository": "https://github.com/XiaoyiYin/Antigravity-capybara-lulu-theme",
   "suggestedPrompts": [
-    "帮我看看水豚噜噜 v5.0 两组明暗自动配对主题怎么切换和恢复默认",
-    "介绍一下 4 套主题专属的 8 动作 3D 盲盒桌宠与 48 帧动态壁纸特色",
-    "帮我运行校验脚本检查 4 套主题的 WCAG 对比度、零紫色与 SVG 合规情况"
+    "帮我看看水豚噜噜 v5.1.0 两组明暗自动配对主题怎么切换和恢复默认",
+    "介绍一下 4 套 100% AI 原创 3D 场景 48 帧动态壁纸与 8 动作盲盒桌宠的特色",
+    "帮我运行校验脚本检查 4 套主题的 WCAG 对比度、零紫色与资产合规情况"
   ]
 }

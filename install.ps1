@@ -21,9 +21,9 @@ function Get-InstalledVersion {
 
 $OldVersion = Get-InstalledVersion -ManifestPath (Join-Path $TargetDir 'plugin.json')
 if ($OldVersion) {
-    Write-Host "Upgrading v$OldVersion -> v5.0.0 ..." -ForegroundColor Yellow
+    Write-Host "Upgrading v$OldVersion -> v5.1.0 ..." -ForegroundColor Yellow
 } else {
-    Write-Host 'Installing Capybara Lulu Theme v5.0.0 for Antigravity...' -ForegroundColor Yellow
+    Write-Host 'Installing Capybara Lulu Theme v5.1.0 for Antigravity...' -ForegroundColor Yellow
 }
 
 $SourceDir = $null
@@ -72,7 +72,7 @@ try {
 
     $NewVersion = Get-InstalledVersion -ManifestPath (Join-Path $SourceDir 'plugin.json')
     if (-not $NewVersion) {
-        $NewVersion = '5.0.0'
+        $NewVersion = '5.1.0'
     }
 
     New-Item -ItemType Directory -Path $TargetDir -Force | Out-Null

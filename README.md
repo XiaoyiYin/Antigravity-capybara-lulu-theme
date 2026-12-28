@@ -1,19 +1,19 @@
 <div align="center">
 
-# 🍊 水豚噜噜 · 芒果橘子全家桶 (Antigravity Theme v5.0)
+# 🍊 水豚噜噜 · 芒果橘子全家桶 (Antigravity Theme v5.1)
 
 **2 组原生明暗自动配对（4 套零紫色纯黄橘主题）**  
-**v5.0 深度程序化暖色/OLED 精修 48 帧动态壁纸 · 4 套专属 8 动作 100% AI 原创 3D 盲盒全身桌宠 & 徽章 Logo**
+**100% AI 原创 4 场景 48 帧动态壁纸 · 4 套专属 8 动作 3D 盲盒全身桌宠 & 徽章 Logo**
 
-[![Version](https://img.shields.io/badge/version-5.0.0-FA8A24?style=flat-square)](./plugin.json)
+[![Version](https://img.shields.io/badge/version-5.1.0-FA8A24?style=flat-square)](./plugin.json)
 [![CI Passing](https://github.com/XiaoyiYin/Antigravity-capybara-lulu-theme/actions/workflows/validate.yml/badge.svg)](https://github.com/XiaoyiYin/Antigravity-capybara-lulu-theme/actions/workflows/validate.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-F5A623?style=flat-square)](./LICENSE)
 [![Zero Purple](https://img.shields.io/badge/palette-Zero%20Purple-C24A05?style=flat-square)](#-亮点特色)
-[![Bundle Size](https://img.shields.io/badge/bundle-~1.76%20MiB-55943C?style=flat-square)](#-仓库结构)
+[![Bundle Size](https://img.shields.io/badge/bundle-2.37%20MiB-55943C?style=flat-square)](#-仓库结构)
 
-![水豚噜噜 v5.0 动态演示](./docs/demo.gif)
+![水豚噜噜 v5.1 动态演示](./docs/demo.gif)
 
-![水豚噜噜 v5.0 全家福总览](./docs/preview.png)
+![水豚噜噜 v5.1 全家福总览](./docs/preview.png)
 
 </div>
 
@@ -23,7 +23,8 @@
 
 - **2 组原生明暗自动配对（4 套零紫色纯黄橘主题）**：遵循同一 `label` 自动配对 `light` / `dark` 变体——在 **摸鱼日常**（温润奶油纸浅 / OLED 焦糖深黑）与 **橘子时光**（清透暖白元气浅 / 烘焙琥珀暖灯夜）两组预设间无缝随系统明暗切换。所有色值经脚本自动化检测：**零紫色色相**（HSL `S > 0.12` 时 `H` 绝不落入 `240°–335°`）。
 - **护眼高对比度（实测全项达标）**：正文、卡片、主控按钮、代码高亮、链接、语义状态色及 18 项 Prism 语法 token 全部通过 `scripts/validate_plugin.py` 实测校验（浅色最小对比度 `>= 4.65:1`，深色最小对比度 `>= 6.65:1`）。
-- **48 帧动态 Home 壁纸 & 护眼 Chat 伴读背景（v5.0 深度程序化暖色/OLED 精修版）**：基于抖音创作者「水豚噜噜⭕️」与「@最爱噜噜」原帧灵感二次动态加工——去除上班壁纸冷蓝墙面与冷蓝杯并平滑映射为温润奶油鹅黄与暖陶橘、适度裁切并柔化晴天边缘模糊色块、对深夜加班壁纸实施 OLED `#140F0A` 极夜焦糖深度暗角融接；保留自然眨眼、咖啡热气、日光金尘、仅窗玻璃精准遮罩的琥珀落雨与台灯呼吸，配套贴合各主题底色的护眼 Chat 伴读柔雾 veil。
+- **全套 100% AI 原创视觉资产**：全套 4 场景壁纸 + 8 动作 3D 桌宠 + 3D 徽章 Logo 均由 AI 100% 原创绘制，严格零紫色、光洁无鼻孔、双脚完整。
+- **48 帧动态 Home 壁纸 & 护眼 Chat 伴读背景（100% AI 原创 3D 场景）**：4 张 16:9 抖音同风哑光粉雾黏土场景（芒果上班奶油木桌工位 / 橘子晴天暖木露台 / 暖灯听雨深焦糖木窗 / 橘灯加班 OLED 焦糖深夜书房），严格零冷蓝墙/蓝杯/青灰夜空；经网格坐标实测精确定位自然眨眼、暖白咖啡热气上升、日光金尘飘动、仅窗玻璃精准遮罩的琥珀落雨与台灯呼吸微动画，并配套贴合各主题底色（`#FAF2DE` / `#FFF9EB` / `#1E1710` / `#140F0A`）的护眼 Chat 伴读柔雾 veil。
 - **4 套主题专属 8 动作抖音风 3D 盲盒全身桌宠 & 3D 徽章 Logo（100% AI 原创绘制）**：摒弃旧版共享挂件，现由 4 份独立 `chatColumn` SVG（`chat-column-work.svg` / `nightwork` / `sunny` / `rainy`）分别匹配专属首帧动作与氛围漂浮特效；**招手打招呼 / 抱大橘子笑 / 鼓腮叉腰哼 / 瘫坐吃香蕉 / 张嘴露大牙 / 软塌塌趴地摸鱼 / 佛系捧暖橘杯发呆 / 呆萌元气小蹦跳** 8 种同模 3D 动作随节拍轮播，哑光粉雾黏土质感、光洁无鼻孔、双脚完整、深色底零白边，支持 `prefers-reduced-motion` 无障碍减动效。
 - **工程化与自动化门禁**：内置零依赖 Python 校验器 `scripts/validate_plugin.py` 与 GitHub Actions CI 工作流，自动校验清单白名单、SemVer、图片魔数/体积、SVG 安全与无外链、对比度、零紫色、Shell 脚本 LF 换行与 PowerShell AST 零错误。
 
@@ -69,7 +70,7 @@ irm https://raw.githubusercontent.com/XiaoyiYin/Antigravity-capybara-lulu-theme/
 curl -fsSL https://raw.githubusercontent.com/XiaoyiYin/Antigravity-capybara-lulu-theme/main/install.sh | bash
 ```
 
-> 安装脚本会自动识别已安装旧版本（输出 `Upgrading vX.Y.Z -> v5.0.0`），网络异常时最多自动重试 3 次，并干净替换 `plugin.json`、`themes/` 与 `assets/`（自动清理旧版废弃文件）。
+> 安装脚本会自动识别已安装旧版本（输出 `Upgrading vX.Y.Z -> v5.1.0`），网络异常时最多自动重试 3 次，并干净替换 `plugin.json`、`themes/` 与 `assets/`（自动清理旧版废弃文件）。
 
 ### 一键卸载
 
@@ -127,7 +128,7 @@ Antigravity-capybara-lulu-theme/
 │   ├── 02-lulu-sunny.json          # 橘子时光 · Light
 │   ├── 03-lulu-rainy.json          # 橘子时光 · Dark
 │   └── 04-lulu-nightwork.json      # 摸鱼日常 · Dark
-├── assets/                         # 3D Logo、动态壁纸、伴读背景与 4 套专属 8 动作 SVG（总包 ~1.76 MiB）
+├── assets/                         # 3D Logo、动态壁纸、伴读背景与 4 套专属 8 动作 SVG（核心总包 2.37 MiB）
 │   ├── logo.png
 │   ├── home-*.webp
 │   ├── chat-*.webp
@@ -135,7 +136,8 @@ Antigravity-capybara-lulu-theme/
 │   ├── chat-column-nightwork.svg
 │   ├── chat-column-sunny.svg
 │   └── chat-column-rainy.svg
-├── plugin.json                     # 插件清单（v5.0.0）
+├── plugin.json                     # 插件清单（v5.1.0）
+├── .gitattributes                  # 跨平台行尾与二进制媒体规则
 ├── install.ps1 / uninstall.ps1     # Windows 安装与卸载脚本（纯 ASCII）
 ├── install.sh / uninstall.sh       # macOS / Linux 安装与卸载脚本（严格 LF）
 ├── CHANGELOG.md                    # 版本变更记录
@@ -147,7 +149,7 @@ Antigravity-capybara-lulu-theme/
 
 ## English Quick Start
 
-A warm, **zero-purple** Capybara Lulu UI theme bundle for Google Antigravity (**v5.0.0**), featuring **2 native Light/Dark auto-paired presets (4 themes)**, **v5.0 deeply refined 48-frame animated Home wallpapers** (HSV warm-remapped work desk, softened sunny edges, deep OLED `#140F0A` nightwork vignette), eye-care **Chat reading backdrops**, and **100% AI-original 3D badge logo + 4 theme-exclusive 8-pose Douyin-style matte 3D clay mascots** (`chatColumn` SVG with per-theme floating effects and `prefers-reduced-motion`).
+A warm, **zero-purple** Capybara Lulu UI theme bundle for Google Antigravity (**v5.1.0**), featuring **2 native Light/Dark auto-paired presets (4 themes)** and a **100% AI-original visual suite**: 4 Douyin-style matte 3D clay 48-frame animated Home wallpapers (with precisely positioned blinking, coffee steam, window-masked amber rain, golden sun motes, and warm lamp breathing), eye-care **Chat reading backdrops**, a high-res **3D badge logo**, and **4 theme-exclusive 8-pose 3D blind-box mascots** (`chatColumn` SVG with per-theme floating effects and `prefers-reduced-motion`).
 
 - **Install (Windows):** `irm https://raw.githubusercontent.com/XiaoyiYin/Antigravity-capybara-lulu-theme/main/install.ps1 | iex`
 - **Install (macOS / Linux):** `curl -fsSL https://raw.githubusercontent.com/XiaoyiYin/Antigravity-capybara-lulu-theme/main/install.sh | bash`
@@ -157,15 +159,8 @@ A warm, **zero-purple** Capybara Lulu UI theme bundle for Google Antigravity (**
 
 ---
 
-## 🗺️ Roadmap
-
-- **v5.1（计划中）**：待生图配额恢复后，将 4 套 48 帧动态 Home 壁纸与对应 Chat 伴读背景分批替换为 **100% AI 原创 16:9 3D 场景壁纸**，实现全链路原创视觉资产。
-
----
-
 ## 🙏 鸣谢与版权声明
 
-- **8 动作 3D 盲盒全身桌宠 & 3D 徽章 Logo**：100% AI 原创绘制，致敬抖音官方 **「水豚噜噜⭕️」** 哑光粉雾黏土风格（光洁无鼻孔、双脚完整）。
-- **4 套 48 帧动态壁纸 & Chat 伴读背景**：v5.0 深度程序化暖色调色精修版，视觉灵感与原帧参考源自抖音创作者 **「水豚噜噜⭕️」** 与 **「@最爱噜噜」**，经二次动态加工与护眼融接制作。
+- **全套视觉资产（4 场景 48 帧动态壁纸 + 4 套 Chat 伴读背景 + 8 动作 3D 盲盒全身桌宠 + 3D 徽章 Logo）**：100% AI 原创绘制，致敬抖音创作者 **「水豚噜噜⭕️」** 哑光粉雾黏土风格美学（严格零紫色、光洁无鼻孔、双脚完整）。
 - 本仓库代码与配置以 [MIT License](./LICENSE) 开源（Copyright © 2026 XiaoyiYin）；角色形象及衍生壁纸素材仅限个人桌面美化与非商业学习交流使用，请勿用于任何商业用途。
 - 如有任何版权或授权异议，请在 [Issues](https://github.com/XiaoyiYin/Antigravity-capybara-lulu-theme/issues) 中联系作者，核实后将第一时间处理。
