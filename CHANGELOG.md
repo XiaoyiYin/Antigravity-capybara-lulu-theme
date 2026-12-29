@@ -2,6 +2,12 @@
 
 All notable changes to **Capybara Lulu Theme (水豚噜噜 · 芒果橘子全家桶)** are documented in this file.
 
+## [5.1.1] - 2026-12-29
+
+### Fixed
+- **彻底去除全部 4 处厚眼皮折痕**：针对 `home-work`、`home-nightwork` 两张壁纸及 3D 桌宠 `Pose 6`（趴地软摸鱼）、`Pose 7`（捧暖橘杯发呆）共 8 只眼睛，采用零污染 2D 二次曲面皮肤拟合无痕抹平厚重眼皮与褶皱，还原光滑芒果黄圆额头与利落无缝平切的官方佛系眼质感。
+- **同步重构建生产资产**：刷新 `assets/home-{work,nightwork}.webp`、`assets/chat-{work,nightwork}.webp`、4 套 8 动作专属 `assets/chat-column-*.svg`、`docs/preview.png` 与 `docs/demo.gif`。
+
 ## [5.1.0] - 2026-12-28
 
 ### Changed

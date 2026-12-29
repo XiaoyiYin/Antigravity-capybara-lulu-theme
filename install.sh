@@ -22,9 +22,9 @@ read_version() {
 
 OLD_VERSION="$(read_version "$TARGET_DIR/plugin.json" || true)"
 if [[ -n "$OLD_VERSION" ]]; then
-  echo "Upgrading v${OLD_VERSION} -> v5.1.0 ..."
+  echo "Upgrading v${OLD_VERSION} -> v5.1.1 ..."
 else
-  echo "Installing Capybara Lulu Theme v5.1.0 for Antigravity..."
+  echo "Installing Capybara Lulu Theme v5.1.1 for Antigravity..."
 fi
 
 if [[ -n "${BASH_SOURCE[0]:-}" && -f "${BASH_SOURCE[0]}" ]]; then
@@ -49,7 +49,7 @@ fi
 
 NEW_VERSION="$(read_version "$SOURCE_DIR/plugin.json" || true)"
 if [[ -z "$NEW_VERSION" ]]; then
-  NEW_VERSION="5.1.0"
+  NEW_VERSION="5.1.1"
 fi
 
 mkdir -p "$TARGET_DIR"

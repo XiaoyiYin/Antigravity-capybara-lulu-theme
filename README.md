@@ -5,7 +5,7 @@
 **2 组原生明暗自动配对（4 套零紫色纯黄橘主题）**  
 **100% AI 原创 4 场景 48 帧动态壁纸 · 4 套专属 8 动作 3D 盲盒全身桌宠 & 徽章 Logo**
 
-[![Version](https://img.shields.io/badge/version-5.1.0-FA8A24?style=flat-square)](./plugin.json)
+[![Version](https://img.shields.io/badge/version-5.1.1-FA8A24?style=flat-square)](./plugin.json)
 [![CI Passing](https://github.com/XiaoyiYin/Antigravity-capybara-lulu-theme/actions/workflows/validate.yml/badge.svg)](https://github.com/XiaoyiYin/Antigravity-capybara-lulu-theme/actions/workflows/validate.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-F5A623?style=flat-square)](./LICENSE)
 [![Zero Purple](https://img.shields.io/badge/palette-Zero%20Purple-C24A05?style=flat-square)](#-亮点特色)
@@ -70,7 +70,7 @@ irm https://raw.githubusercontent.com/XiaoyiYin/Antigravity-capybara-lulu-theme/
 curl -fsSL https://raw.githubusercontent.com/XiaoyiYin/Antigravity-capybara-lulu-theme/main/install.sh | bash
 ```
 
-> 安装脚本会自动识别已安装旧版本（输出 `Upgrading vX.Y.Z -> v5.1.0`），网络异常时最多自动重试 3 次，并干净替换 `plugin.json`、`themes/` 与 `assets/`（自动清理旧版废弃文件）。
+> 安装脚本会自动识别已安装旧版本（输出 `Upgrading vX.Y.Z -> v5.1.1`），网络异常时最多自动重试 3 次，并干净替换 `plugin.json`、`themes/` 与 `assets/`（自动清理旧版废弃文件）。
 
 ### 一键卸载
 
